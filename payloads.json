@@ -171,19 +171,6 @@
       "details_url": "https://raw.githubusercontent.com/EchoStretch/kstuff-ng/main/README.md"
     },
     {
-      "id": "echostretch-kstuff-ng-kstuff",
-      "name": "kstuff",
-      "description": "",
-      "filename": "kstuff.elf",
-      "version": "1.06",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf",
-      "author": "EchoStretch",
-      "source": "https://github.com/EchoStretch/kstuff-ng",
-      "last_update": "2026-12-26",
-      "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
-      "details_url": "https://raw.githubusercontent.com/EchoStretch/kstuff-ng/main/README.md"
-    },
-    {
       "id": "drakmor-shadowmountplus",
       "name": "ShadowMountPlus",
       "description": "Automated background auto-mounter payload for jailbroken PS5 consoles. Detects, mounts, and installs game backups from internal or external storage, with support for UFS, exFAT, PFS, and nested compressed PFS containers.",
