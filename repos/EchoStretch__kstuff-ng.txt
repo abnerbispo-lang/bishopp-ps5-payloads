@@ -1,0 +1,1 @@
+https://github.com/EchoStretch/kstuff-ng#kstuff-14xx.elf,kstuff.elf
