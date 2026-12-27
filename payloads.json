@@ -210,19 +210,6 @@
       "details_url": "https://raw.githubusercontent.com/owendswang/ps5-web-file-manager/main/README.md"
     },
     {
-      "id": "atreus04-gg-ps5tailscale",
-      "name": "ps5tailscale",
-      "description": "PS5 instance of tailscale",
-      "filename": "ps5tailscale-v1.0.3.elf",
-      "version": "1.0.3-beta",
-      "url": "https://github.com/atreus04-GG/ps5tailscale/releases/download/v1.0.3-beta/ps5tailscale-v1.0.3.elf",
-      "author": "atreus04-GG",
-      "source": "https://github.com/atreus04-GG/ps5tailscale",
-      "last_update": "2026-10-08",
-      "checksum": "ecfbb8fb8bdc0047f196753e3562d249087f8fcdeaa283a778c56ef75ca3a956",
-      "details_url": "https://raw.githubusercontent.com/atreus04-GG/ps5tailscale/main/README.md"
-    },
-    {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
