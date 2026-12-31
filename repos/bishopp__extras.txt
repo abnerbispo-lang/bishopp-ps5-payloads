@@ -1,0 +1,4 @@
+https://github.com/notmaj0r/CheatRunner#CheatRunner.elf
+https://github.com/aydencharles/onionHEN#OnionHEN.elf
+https://github.com/0xFlan/flan-saves#flan-saves.elf
+https://github.com/Pharaoh2k/kstuff-ng-p2k#kstuff-ng-p2k-*.elf
