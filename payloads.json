@@ -71,12 +71,12 @@
       "name": "garlic-savemgr",
       "description": "A Local Save Manager for your PS5",
       "filename": "garlic-savemgr.elf",
-      "version": "2.0.15",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.15/garlic-savemgr.elf",
+      "version": "2.0.16",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.16/garlic-savemgr.elf",
       "author": "earthonion",
       "source": "https://github.com/earthonion/garlic-savemgr",
       "last_update": "2026-12-30",
-      "checksum": "a08179a12313d8ef41c4fe9473946f164128d8ffd6297dbcb071569e42a3af01",
+      "checksum": "de64d5e7fca2d226114f93bde49c82c81d44f5457fa943c449943ed86ced3c24",
       "details_url": "https://raw.githubusercontent.com/earthonion/garlic-savemgr/main/README.md"
     },
     {
@@ -213,13 +213,13 @@
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "filename": "ps5upload-14.0.20.elf",
-      "version": "14.0.20",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.20/ps5upload-14.0.20.elf",
+      "filename": "ps5upload-14.0.21.elf",
+      "version": "14.0.21",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload",
-      "last_update": "2026-12-30",
-      "checksum": "d9efdabdc67588c9b36e39859689a1963049617b3e25e66e797c536fe7b75b71",
+      "last_update": "2026-12-31",
+      "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/README.md"
     },
     {
@@ -234,6 +234,58 @@
       "last_update": "2026-12-23",
       "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "details_url": "https://raw.githubusercontent.com/drakmor/ShadowMountPlus/1.7/README.md"
+    },
+    {
+      "id": "notmaj0r-cheatrunner-cheatrunner",
+      "name": "CheatRunner",
+      "description": "A web-based Cheats & Patches for PS5!",
+      "filename": "CheatRunner.elf",
+      "version": "0.18.2",
+      "url": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.2/CheatRunner.elf",
+      "author": "notmaj0r",
+      "source": "https://github.com/notmaj0r/CheatRunner",
+      "last_update": "2026-12-27",
+      "checksum": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3",
+      "details_url": "https://raw.githubusercontent.com/notmaj0r/CheatRunner/main/README.md"
+    },
+    {
+      "id": "aydencharles-onionhen-onionhen",
+      "name": "OnionHEN",
+      "description": "Yet another toolbox for jailbroken PS5",
+      "filename": "OnionHEN.elf",
+      "version": "1.1.0",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.1.0/OnionHEN.elf",
+      "author": "aydencharles",
+      "source": "https://github.com/aydencharles/onionHEN",
+      "last_update": "2026-12-29",
+      "checksum": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67",
+      "details_url": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/README.md"
+    },
+    {
+      "id": "0xflan-flan-saves-flan-saves",
+      "name": "flan-saves",
+      "description": "Save editor for PS5 and PS4 saves that runs on the console. Firmware 14.42.",
+      "filename": "flan-saves.elf",
+      "version": "1.6.1",
+      "url": "https://github.com/0xFlan/flan-saves/releases/download/v1.6.1/flan-saves.elf",
+      "author": "0xFlan",
+      "source": "https://github.com/0xFlan/flan-saves",
+      "last_update": "2026-12-30",
+      "checksum": "a09ce06c4a84f44b69f60e3a723d75651d69cd4bcd8d498be309f8cf1de1ab4b",
+      "details_url": "https://raw.githubusercontent.com/0xFlan/flan-saves/main/README.md"
+    },
+    {
+      "id": "pharaoh2k-kstuff-ng-p2k-kstuff-ng-p2k",
+      "name": "kstuff-ng-p2k",
+      "description": "",
+      "filename": "kstuff-ng-p2k-1.06.4.elf",
+      "version": "1.06.4",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
+      "author": "Pharaoh2k",
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k",
+      "last_update": "2026-12-31",
+      "checksum": "641ddeeef7ba2db8627874e73d2392121690eeed76d84ee203a7d26092cd6838",
+      "details_url": "https://raw.githubusercontent.com/Pharaoh2k/kstuff-ng-p2k/main/README.md"
     }
   ]
 }
